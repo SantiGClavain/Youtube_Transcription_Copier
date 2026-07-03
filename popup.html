@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Transcription Copier</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <h1>Transcripción</h1>
+        <span id="stateBadge" class="badge">Listo</span>
+      </header>
+
+      <button id="copyButton" class="primary" type="button">
+        Copiar sin tiempos
+      </button>
+
+      <button id="copyWithTimestampsButton" class="secondary" type="button">
+        Copiar con timestamps
+      </button>
+
+      <label class="checkbox-row">
+        <input id="includeTitleCheckbox" type="checkbox" checked>
+        <span>Incluir título</span>
+      </label>
+
+      <label class="checkbox-row">
+        <input id="includeUrlCheckbox" type="checkbox" checked>
+        <span>Incluir enlace</span>
+      </label>
+
+      <button id="debugButton" class="secondary hidden" type="button">
+        Copiar diagnóstico
+      </button>
+
+      <p id="message" class="message" role="status" aria-live="polite">
+        Abre un vídeo de YouTube y pulsa el botón.
+      </p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
+
